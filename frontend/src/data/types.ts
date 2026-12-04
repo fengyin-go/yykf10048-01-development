@@ -18,6 +18,8 @@ export type ModuleMeta = {
   actions: string[]
   actionTargets: Record<string, string>
   hold?: { action: string; source: string; match_field: string; source_status: string; message: string } | null
+  /** 系统托管字段：列表照常展示，但登记表单不提供输入。 */
+  readonlyFields?: string[]
   metrics: string[]
 }
 
